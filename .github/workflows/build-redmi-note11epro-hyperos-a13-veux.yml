@@ -1,4 +1,4 @@
-name: Build Redmi Note 11E Pro (Veux) (HyperOS a13)
+name: Build Redmi Note 11E Pro (Veux) (HyperOS1 a13)
 
 on:
   workflow_call:
@@ -12,7 +12,7 @@ env:
   CUSTOM_CMDS : "CLANG_TRIPLE=aarch64-linux-gnu-"
   EXTRA_CMDS : "LD=ld.lld LLVM=1 LLVM_IAS=1"
 
-  KERNEL_SOURCE : "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.4.274.tar.xz"
+  KERNEL_SOURCE : "https://github.com/dereference23/kernel_xiaomi_sm6375.git"
   KERNEL_BRANCH : ""
 
   CLANG_SOURCE : "https://github.com/llvm/llvm-project/releases/download/llvmorg-19.1.7/LLVM-19.1.7-Linux-X64.tar.xz"
